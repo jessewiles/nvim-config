@@ -12,9 +12,6 @@ if not (vim.uv or vim.loop).fs_stat(lazypath) then
 end
 vim.opt.rtp:prepend(lazypath)
 
--- Set Python host
-vim.g.python3_host_prog = vim.fn.expand("$HOME") .. "/.local/venv/nvim/bin/python"
-
 -- Leader key
 vim.g.mapleader = ","
 vim.g.maplocalleader = ","

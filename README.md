@@ -9,13 +9,6 @@ git clone git@github.com:jessewiles/nvim-config.git ~/.config/nvim
 nvim
 ```
 
-The Python provider expects a virtualenv at `~/.local/venv/nvim` with `pynvim` installed:
-
-```sh
-python3 -m venv ~/.local/venv/nvim
-~/.local/venv/nvim/bin/pip install pynvim
-```
-
 Plugin versions are pinned in `lazy-lock.json`. Run `:Lazy restore` to match them, or `:Lazy update` to move them forward.
 
 ## Layout
