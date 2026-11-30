@@ -1,5 +1,2 @@
-# vim-plug clones of third-party plugins (each has its own .git)
-plugged/
-
 # points at a private work repo
 lua/plugins/lore.lua
